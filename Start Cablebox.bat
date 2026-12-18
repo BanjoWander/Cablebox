@@ -1,7 +1,7 @@
 @echo off
 cd /d "%~dp0"
 set "PATH=%~dp0tools;%PATH%"
-title Cablebox 1.0 RC1 - Local recorder
+title Cablebox 1.0 RC2 - Local recorder
 where py >nul 2>nul
 if %errorlevel% equ 0 (
   py -3 cablebox.py

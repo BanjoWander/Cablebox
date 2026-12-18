@@ -588,7 +588,7 @@ def demo_programmes(start,end):
 
 
 class Handler(BaseHTTPRequestHandler):
-    server_version='Cablebox/1.0-rc.1'
+    server_version='Cablebox/1.0-rc.2'
     def end_headers(self):
         self.send_header('X-Frame-Options','DENY')
         self.send_header('Content-Security-Policy',"frame-ancestors 'none'; base-uri 'none'; object-src 'none'; script-src 'self'")
@@ -640,7 +640,7 @@ class Handler(BaseHTTPRequestHandler):
                 file=Path(job['path']); self.send_response(200); self.send_header('Content-Type','application/octet-stream'); self.send_header('Content-Disposition',"attachment; filename*=UTF-8''"+urllib.parse.quote(file.name)); self.send_header('Content-Length',str(file.stat().st_size)); self.end_headers()
                 with file.open('rb') as f: shutil.copyfileobj(f,self.wfile,1024*1024)
                 return
-            assets={'/':'index.html','/styles.css':'styles.css','/app.js':'app.js','/studio.js':'studio.js','/metadata.js':'metadata.js'}
+            assets={'/cablebox-icon.svg':'cablebox-icon.svg','/':'index.html','/styles.css':'styles.css','/app.js':'app.js','/studio.js':'studio.js','/metadata.js':'metadata.js'}
             if u.path not in assets: return self.reply({'error':'Not found.'},404)
             raw=(ROOT/'web'/assets[u.path]).read_bytes()
             if u.path=='/': raw=raw.replace(b'__CABLEBOX_TOKEN__',TOKEN.encode())

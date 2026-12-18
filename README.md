@@ -1,8 +1,10 @@
+![Cablebox](cablebox-logo.svg)
+
 # Cablebox
 
-**A local TV recorder and cut editor by BanjoEncodes** · 1.0 RC1
+**A local TV recorder and cut editor** · 1.0 RC2
 
-[**Download for Windows**](https://github.com/BanjoWander/Cablebox/releases/download/v1.0.0-rc.1/Cablebox-1.0-RC1.zip) · [Release notes](https://github.com/BanjoWander/Cablebox/releases/tag/v1.0.0-rc.1) · [User guide](GUIDE.md) · [Report a bug](https://github.com/BanjoWander/Cablebox/issues)
+[**Download for Windows**](https://github.com/BanjoWander/Cablebox/releases/download/v1.0.0-rc.2/Cablebox-1.0-RC2.zip) · [**Setup tutorial**](SETUP.md) · [Release notes](https://github.com/BanjoWander/Cablebox/releases/tag/v1.0.0-rc.2) · [User guide](GUIDE.md) · [Report a bug](https://github.com/BanjoWander/Cablebox/issues)
 
 Schedule a show, keep the full recording, and make a smaller viewing copy with your own cuts. Cablebox runs on your computer and opens in your browser. You can try it without an account or a channel subscription.
 
@@ -28,9 +30,9 @@ Schedule a show, keep the full recording, and make a smaller viewing copy with y
 | Export | Choose a target size, use two-pass x264 and retime available text subtitles. Save an optional NFO and cut list. |
 | Organize | Match shows with your own TMDB token and group several stories in one file. |
 
-## Upgrading from the 2.1 beta
+## Upgrading from RC1 or the development beta
 
-1.0 RC1 starts the public release series. The earlier 2.1 label was a development number. [Back up and migrate your data](GUIDE.md#upgrade) before switching. RC1 adds a recording folder check and stops startup if the saved state is unreadable or missing required sections.
+RC2 replaces fixed export sizes with **Constant quality** and **Custom MiB**. [Back up and migrate your data](GUIDE.md#upgrade) before switching.
 
 ## Source and feedback
 

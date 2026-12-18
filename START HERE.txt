@@ -1,5 +1,5 @@
-CABLEBOX 1.0   /   RELEASE CANDIDATE 1
-Local TV recorder and cut editor by BanjoEncodes
+CABLEBOX 1.0   /   RELEASE CANDIDATE 2
+Local TV recorder and cut editor
 
 Extract the ZIP to a writable folder on your PC. Keep the whole folder together.
 Install Python 3.10+ from https://www.python.org/downloads/windows/
@@ -18,4 +18,4 @@ Share only the original ZIP. Your working folder contains private information.
 Keep logs, data, URLs and access tokens out of screenshots and bug reports.
 For support, include the version, OS, steps, expected result and actual result.
 
-See README.md for setup details, upgrading, and known limitations.
+Open SETUP.md for a step-by-step tutorial. See README.md for setup details, upgrading, and known limitations.
