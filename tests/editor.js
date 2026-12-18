@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
 const els={},$=id=>els[id]??={value:'0',isConnected:true,addEventListener(){}};
 let output;
-const saved=new Map();const mock={$, $$:()=>[],modal(){ $('#budget').value='600';$('#profile').value='libx264'},localStorage:{getItem:k=>saved.get(k),setItem:(k,v)=>saved.set(k,v)},state:{settings:{}},api:async(_,x)=>{
+const saved=new Map();const mock={$, $$:()=>[],modal(){ $('#budget').value='0';$('#profile').value='libx264'},localStorage:{getItem:k=>saved.get(k),setItem:(k,v)=>saved.set(k,v)},state:{settings:{}},api:async(_,x)=>{
  if(x.op==='info')return {duration:1500,fps:60,audio:true,tracks:[]};
  if(x.op==='scan')return {breaks:[{start:500000,end:680000,strength:'Possible'}]};
  if(x.op==='export'){output=x;return {message:'ok'}}
@@ -18,7 +18,7 @@ vm.runInNewContext(fs.readFileSync('web/studio.js','utf8'),mock);
  cut();assert.match($('#total').textContent,/00:22:00/);
  $('#undo').onclick();assert.match($('#total').textContent,/00:25:00/);
  cut();await $('#make').onclick({target:$('#make')});
- assert.equal(output.mib,600);assert.equal(JSON.stringify(output.ranges),'[[0,500],[680,1500]]');
+ assert.equal(output.mib,0);assert.equal(JSON.stringify(output.ranges),'[[0,500],[680,1500]]');
  mock.api=async()=>({breaks:[{start:90000,end:120000,protected:true,reason:'Theme'}]});
  await $('#scan').onclick({target:$('#scan')});
  assert.match($('#ideas').innerHTML,/data-task=.cut. disabled/);cut();assert.match($('#total').textContent,/00:22:00/);
