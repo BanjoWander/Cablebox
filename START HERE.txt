@@ -1,4 +1,4 @@
-CABLEBOX 1.0   /   RELEASE CANDIDATE 2
+CABLEBOX 1.0   /   RELEASE CANDIDATE 1
 Local TV recorder and cut editor
 
 Extract the ZIP to a writable folder on your PC. Keep the whole folder together.

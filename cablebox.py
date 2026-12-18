@@ -588,7 +588,7 @@ def demo_programmes(start,end):
 
 
 class Handler(BaseHTTPRequestHandler):
-    server_version='Cablebox/1.0-rc.2'
+    server_version='Cablebox/1.0-rc.1'
     def end_headers(self):
         self.send_header('X-Frame-Options','DENY')
         self.send_header('Content-Security-Policy',"frame-ancestors 'none'; base-uri 'none'; object-src 'none'; script-src 'self'")

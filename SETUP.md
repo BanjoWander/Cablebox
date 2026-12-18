@@ -8,7 +8,7 @@ Already running Cablebox? [Follow the upgrade instructions](GUIDE.md#upgrade) to
 
 ## 1. Extract the app
 
-Download [Cablebox 1.0 RC2](https://github.com/BanjoWander/Cablebox/releases/download/v1.0.0-rc.2/Cablebox-1.0-RC2.zip). Right-click the ZIP in File Explorer and choose **Extract All**. Open the extracted folder containing **Start Cablebox.bat**. Keep the subfolders together.
+Download [Cablebox 1.0 RC1](https://github.com/BanjoWander/Cablebox/releases/download/v1.0.0-rc.1/Cablebox-1.0-RC1.zip). Right-click the ZIP in File Explorer and choose **Extract All**. Open the extracted folder containing **Start Cablebox.bat**. Keep the subfolders together.
 
 ## 2. Install the two requirements
 
@@ -18,7 +18,7 @@ Download [Cablebox 1.0 RC2](https://github.com/BanjoWander/Cablebox/releases/dow
 Your folder should look like this, among other files.
 
 ```text
-Cablebox-1.0-RC2/
+Cablebox-1.0-RC1/
     Start Cablebox.bat
     cablebox.py
     tools/

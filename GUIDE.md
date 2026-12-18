@@ -1,5 +1,5 @@
 ## Upgrade
-Finish running recordings and exports. Close the old server. Extract 1.0 RC2 into a new directory. Inside the folder containing Start Cablebox.bat create a data folder and copy data/state.json and optionally data/tmdb.token from the old version. Keep both files private. Keep previous media at its original path. Launch Start Cablebox.bat and refresh with Ctrl+F5. Check archive and export locations before scheduling. Only run one version.
+Finish running recordings and exports. Close the old server. Extract 1.0 RC1 into a new directory. Inside the folder containing Start Cablebox.bat create a data folder and copy data/state.json and optionally data/tmdb.token from the old version. Keep both files private. Keep previous media at its original path. Launch Start Cablebox.bat and refresh with Ctrl+F5. Check archive and export locations before scheduling. Only run one version.
 
 ## Find and follow
 Select a programme and click Follow show. My shows lists current and future exact title matches across mapped channels, up to 250 results per search. This list lives in this browser. Scheduling is manual. Completed labels check Cablebox history using matching show, episode and subtitle fields, so verify repeats if guide data is incomplete. Search Recordings by show, episode or channel and filter by status. Export history lists the last 30 copies per recording.
