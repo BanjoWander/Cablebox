@@ -15,7 +15,7 @@ async function studioOpen(job){
  const key='cuts13:'+job.id;
  let ranges=JSON.parse(localStorage.getItem(key)||'[]'),a=0,z=end,seq=0,timer,dirty=false;
  let guesses=[],history=[],guards=[],redo=[];
- modal('Cut studio · 1.0 RC2',`<section id="studio">
+ modal('Cut studio · 1.0 RC1',`<section id="studio">
  <div><b>${esc(job.title)}</b> · ${esc(job.episode)} <small>Archive stays intact · ${clock(end)}</small></div>
  <div class="workbench"><div>
  <div class="screen"><img id="shot" alt="Loading frame"><span id="cursor"></span></div>
