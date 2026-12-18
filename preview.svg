@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300">
+<rect width="1040" height="300" rx="18" fill="#12151d"/>
+<g font-family="Arial,sans-serif" fill="#f3f5ff" font-size="18">
+<rect x="30" y="24" width="44" height="44" rx="12" fill="#ffae72"/>
+<path d="M47 31l5 5 6-5M40 38h24v19H40zM49 43l7 4-7 5z" stroke="#181723" fill="none" stroke-width="2"/>
+<text x="88" y="55" font-size="28" font-weight="bold">cablebox<tspan fill="#ffae72">.</tspan></text>
+<text x="270" y="53">TV guide</text><text x="390" y="53" fill="#adb5cc">Recordings</text>
+<text x="985" y="53" text-anchor="end" fill="#88e3be">● Engine online</text>
+<g fill="#a9b5cb" font-size="15"><text x="225" y="108">19:00</text><text x="482" y="108">19:30</text><text x="748" y="108">20:00</text></g>
+<rect x="30" y="121" width="178" height="66" rx="8" fill="#242a39"/>
+<rect x="215" y="121" width="252" height="66" rx="8" fill="#463662" stroke="#bb99ff" stroke-width="2"/>
+<rect x="474" y="121" width="256" height="66" rx="8" fill="#242a39"/>
+<rect x="737" y="121" width="273" height="66" rx="8" fill="#242a39"/>
+<text x="46" y="161">Toon Workshop</text><text x="232" y="161">Saturday Club</text><text x="492" y="161">Ink &amp; Paint</text><text x="755" y="161">Studio Stories</text>
+<text x="31" y="244" font-weight="bold">Cut Studio</text>
+<path d="M215 238H810" stroke="#343c50" stroke-width="18"/><path d="M243 238H480M555 238H779" stroke="#77d9b6" stroke-width="18"/><path d="M480 214v47" stroke="#ffae72" stroke-width="4"/>
+<rect x="840" y="214" width="170" height="48" rx="9" fill="#ffae72"/><text x="925" y="245" text-anchor="middle" fill="#191c27">Export copy</text></g></svg>

@@ -1,0 +1,21 @@
+CABLEBOX 1.0   /   RELEASE CANDIDATE 1
+Local TV recorder and cut editor by BanjoEncodes
+
+Extract the ZIP to a writable folder on your PC. Keep the whole folder together.
+Install Python 3.10+ from https://www.python.org/downloads/windows/
+Install FFmpeg with libx264 and FFprobe from https://ffmpeg.org/download.html
+On Windows you can put ffmpeg.exe and ffprobe.exe in the tools folder.
+Double-click Start Cablebox.bat. Keep the console running and the PC awake.
+If needed, open http://127.0.0.1:8765 in a browser on the same PC.
+
+Open Setup & help and choose Demo clip. After about 10 seconds, check
+Recordings and try Trim & export. The demo uses a test tone and colour bars.
+Choose storage folders in Settings before adding your own sources.
+Only use trusted sources you have permission to access and record.
+No channels, guide subscriptions, API keys or dependencies are included.
+
+Share only the original ZIP. Your working folder contains private information.
+Keep logs, data, URLs and access tokens out of screenshots and bug reports.
+For support, include the version, OS, steps, expected result and actual result.
+
+See README.md for setup details, upgrading, and known limitations.

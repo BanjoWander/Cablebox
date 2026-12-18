@@ -1,0 +1,11 @@
+data/
+__pycache__/
+*.pyc
+*.token
+*.log
+.env
+*.exe
+*.m3u*
+*.ts
+*.mkv
+!samples/CC1-Test.mkv
