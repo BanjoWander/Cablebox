@@ -15,7 +15,7 @@ async function studioOpen(job){
  const key='cuts13:'+job.id;
  let ranges=JSON.parse(localStorage.getItem(key)||'[]'),a=0,z=end,seq=0,timer,dirty=false;
  let guesses=[],history=[],guards=[],redo=[];
- modal('Cut studio · 1.0 RC1',`<section id="studio">
+ modal('Cut studio · 1.0 RC2',`<section id="studio">
  <div><b>${esc(job.title)}</b> · ${esc(job.episode)} <small>Archive stays intact · ${clock(end)}</small></div>
  <div class="workbench"><div>
  <div class="screen"><img id="shot" alt="Loading frame"><span id="cursor"></span></div>
@@ -35,8 +35,8 @@ async function studioOpen(job){
  <div class="actions"><button id="learn">Learn logo</button><button id="forget">Forget</button></div><small id="logo-result"></small></details>
  <label>File name<input id="exportname" maxlength="180" value="${esc(tmName(job)||[job.title,job.episode,job.subtitle].filter(Boolean).join(' - '))}"></label>
  <label>Output profile<select id="profile"><option value="libx264">H.264 · CPU</option><option value="h264_nvenc">H.264 · NVIDIA</option><option value="hevc_nvenc">H.265 · NVIDIA</option><option value="remux">Rebuild index · full MKV</option></select></label>
- <label>Target size<select id="budget"><option value="0">Constant quality</option><option value="350">Compact · 350 MiB</option><option value="500">Balanced · 500 MiB</option><option value="600" selected>BanjoEncodes · 600 MiB</option><option value="800">High quality · 800 MiB</option><option value="-1">Custom MiB</option></select></label>
- <input id="custom" aria-label="Custom target MiB" hidden type="number" min="1" max="50000" value="600">
+ <label>Target size<select id="budget"><option value="0">Constant quality</option><option value="-1">Custom MiB</option></select></label>
+ <input id="custom" aria-label="Custom target MiB" hidden type="number" min="1" max="50000" placeholder="MiB">
  <small id="estimate"></small>
  <label>Subtitles<select id="track">${m.tracks.map(t=>`<option value="${t.index}">${esc(t.label)}</option>`).join('')}<option value="-1">No separate subtitles</option></select></label>
  <label class="bundle"><input type="checkbox" id="bundle"> Library files · NFO, cuts & available SRT</label>
